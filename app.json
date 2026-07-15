@@ -4,10 +4,6 @@
     "slug": "moneytrack",
     "version": "1.0.0",
     "version": "1.0.0",
-"cli": {
-  "appVersionSource": "remote"
-},
-"orientation": "portrait",
     "orientation": "portrait",
     "icon": "./icon.png",
     "userInterfaceStyle": "dark",
